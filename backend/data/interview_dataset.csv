@@ -1,0 +1,15 @@
+question,answer,score
+
+"What is React?","React is a JavaScript library for building user interfaces.",95
+
+"What is React?","React helps build reusable UI components.",90
+
+"What is React?","React is frontend framework.",70
+
+"What is React?","I don't know React.",10
+
+"Explain Virtual DOM.","Virtual DOM is a lightweight copy of the DOM used for efficient updates.",95
+
+"Explain Virtual DOM.","Virtual DOM improves React rendering performance.",85
+
+"Explain Virtual DOM.","DOM is database.",5
